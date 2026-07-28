@@ -21,3 +21,9 @@ dist/
 # Lokal geliştirme yardımcıları (repoya girmemeli)
 frontend/npm-wrapper.sh
 .claude/
+
+# Üretilen görseller (çalışma zamanında yeniden oluşturulur; repoya girmemeli)
+backend/generated_images/*.png
+
+# Tek servis derlemesinde frontend build'i (Docker içinde üretilir)
+backend/frontend_dist/
