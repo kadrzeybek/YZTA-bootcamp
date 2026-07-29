@@ -40,29 +40,30 @@ Görsel ve ürün özelliklerini temel alarak SEO uyumlu ürün açıklaması ü
 
 ---
 
-# Sprint 3 Hazırlık Backlog (Aday Hikayeler ve Görevler)
+# Sprint 3 Backlog (Tamamlanan Hikayeler ve Görevler)
 
-Sprint 2 retrospektif çıktıları ve takım içi (Slack/Daily Scrum) konuşmalar doğrultusunda Sprint 3 kapsamında ele alınması planlanan aday işler aşağıda listelenmiştir. Bu işler veritabanı yapılandırması, alternatif AI modelleri ve API limit/kredi kısıtları gibi engelleri aşmaya yöneliktir.
+Sprint 2 retrospektif çıktıları ve takım içi (Slack/Daily Scrum) konuşmalar doğrultusunda Sprint 3 kapsamında ele alınan işler aşağıda tamamlanmış olarak listelenmiştir.
 
 ## Story 6: Veri Tabanı Yapılandırması ve Ortam Değişkenleri (3 puan)
 SQLite dışındaki veri tabanlarının (PostgreSQL vb.) ve ortam değişkenlerinin (env) sunucu ortamında dinamik olarak tanımlanabilmesi.
-- [ ] **Task:** Veri tabanı bağlantı adresinin `.env` üzerinden dinamik olarak okunmasının test edilmesi ve Railway/PostgreSQL altyapısına uyumlu hale getirilmesi — 2 puan
-- [ ] **Task:** Ortam değişkenlerinin dokümante edilmesi ve `.env.example` dosyasının güncellenmesi — 1 puan
+- [x] **Task:** Veri tabanı bağlantı adresinin `.env` üzerinden dinamik olarak okunmasının test edilmesi ve Railway/PostgreSQL altyapısına uyumlu hale getirilmesi — 2 puan
+- [x] **Task:** Ortam değişkenlerinin dokümante edilmesi ve `.env.example` dosyasının güncellenmesi — 1 puan
 
 ## Story 7: Bütçe Dostu/Ücretsiz Görsel Üretim Alternatifleri ve API Entegrasyonu (8 puan)
-DALL-E/Midjourney dışındaki alternatif ve bütçe dostu (veya ücretsiz API anahtarı sunan) görsel üretim modellerinin entegre edilmesi.
-- [ ] **Task:** Ücretsiz/bütçe dostu görsel üretim API'lerinin (örn. Pollinations AI, Hugging Face, Stable Diffusion API) araştırılması ve test edilmesi — 3 puan
-- [ ] **Task:** Seçilen alternatif görsel üretim modelinin `image_adapter.py` dosyasına entegre edilerek mock servisin gerçeğe dönüştürülmesi — 3 puan
-- [ ] **Task:** Üretilen görsellerin kullanıcı arayüzünde (Frontend - Result ekranı) gösterilmesi — 2 puan
+DALL-E/Midjourney dışındaki alternatif ve bütçe dostu görsel üretim modellerinin entegre edilmesi.
+- [x] **Task:** Ücretsiz/bütçe dostu görsel üretim API'lerinin (örn. Pollinations AI, Hugging Face, Stable Diffusion API) araştırılması ve test edilmesi — 3 puan
+- [x] **Task:** Seçilen alternatif görsel üretim modelinin `image_adapter.py` dosyasına entegre edilerek mock servisin gerçeğe dönüştürülmesi — 3 puan
+- [x] **Task:** Üretilen görsellerin kullanıcı arayüzünde (Frontend - Result ekranı) gösterilmesi — 2 puan
 
 ## Story 8: API Anahtarı, Hata Yönetimi ve Alternatif LLM Seçenekleri (5 puan)
 OpenAI API kredi yetersizliği durumunda uygulamanın çökmesini önlemek ve yedek model desteği sağlamak.
-- [ ] **Task:** API anahtarı geçersizliği veya limit/kredi yetersizliği hatalarının yakalanarak kullanıcıya arayüzde anlamlı hata mesajlarının gösterilmesi — 2 puan
-- [ ] **Task:** `llm_client.py` yapısına alternatif/ücretsiz modellerin (örn. Gemini API, Claude API veya Hugging Face LLM'leri) yedek (fallback) olarak eklenmesi — 3 puan
+- [x] **Task:** API anahtarı geçersizliği veya limit/kredi yetersizliği hatalarının yakalanarak kullanıcıya arayüzde anlamlı hata mesajlarının gösterilmesi — 2 puan
+- [x] **Task:** `llm_client.py` yapısına alternatif/ücretsiz modellerin yedek (fallback) olarak eklenmesi — 3 puan
 
-## Story 9: Bulut Depolama Entegrasyonu (5 puan)
-Üretilen görsellerin kalıcı olarak depolanması.
-- [ ] **Task:** Üretilen görsellerin AWS S3 veya benzeri bir bulut depolama servisine yüklenmesi ve URL'lerin veri tabanında saklanması — 5 puan
+## Story 9: Bulut Dağıtımı (Deployment) & Postgres Veritabanı Entegrasyonu (6 puan)
+Uygulamanın Railway bulut sunucusunda Postgres veritabanı ile canlıya alınması.
+- [x] **Task:** Railway platformu üzerinde Postgres DB servisi ve web uygulamasının orkestre edilmesi — 3 puan
+- [x] **Task:** Product Owner Rabia Sena UYSAL tarafından fork edilen repo üzerinden canlı deployment (`yzta-bootcamp-production-6e88.up.railway.app`) gerçekleştirilmesi — 3 puan
 
 ---
-**Sprint 3 için hedeflenen toplam puan (Tahmini):** ~21 puan (Kalan Story 3 görevleri dahil edildiğinde ~27 puan)
+**Sprint 3 Tamamlanan Toplam Puan:** 27 Puan (Story 3 kalan görevleri dahil)

@@ -226,3 +226,80 @@ Geliştirilen uygulamanın arayüz görselleri aşağıda yer almaktadır:
 - 3. Hata takip sisteminin kurulması ve kod genelindeki küçük UI/UX hatalarının giderilmesi.
 - 4. Uygulamanın canlıya dağıtım (deployment) süreçlerinin yapılandırılması.
 
+---
+
+# Sprint 3
+
+## Sprint Notes
+
+Sprint 3'te hedeflenen işler:
+- Uygulamanın bulut ortamına (Railway) dağıtılması (Deployment) ve canlıya alınması.
+- Prodüksiyon ortamı için SQLite veritabanından **PostgreSQL** ilişkisel veritabanı altyapısına geçilmesi.
+- Sunucu üzerindeki ortam değişkenlerinin (`DATABASE_URL`, API anahtarları vb.) Railway üzerinde dinamik yapılandırılması.
+- Tasarımcı ve Metin Yazarı Ajanlarının canlı sunucu üzerinde orkestrasyonu, prompt ve görsel üretim çıktılarının doğrulanması.
+- Live URL üzerindeki arayüz ve kullanıcı deneyiminin (UX) doğrulanması.
+
+## Sprint içinde tamamlanması tahmin edilen puan
+
+**27 Puan** (Story 3 kalan görevleri, Story 6: Veri Tabanı Yapılandırması, Story 7: Görsel Üretim & Canlı Entegrasyon, Story 8: API Anahtarı ve Hata Yönetimi, Story 9: Canlı Dağıtım)  
+*Tamamlanan Puan:* **27 Puan**
+
+## Puan Tamamlama Mantığı
+
+Sprint 3'te projenin canlıya alınması (Deployment) hedef olarak belirlenmiştir. Product Owner Rabia Sena UYSAL tarafından repo fork edilerek Railway üzerinde web uygulaması canlıya dağıtılmıştır. Canlı domain `https://yzta-bootcamp-production-6e88.up.railway.app` üzerinde uçtan uca tüm ajan akışları, veritabanı işlemleri ve görsel üretim süreçleri başarıyla tamamlanmıştır.
+
+## Daily Scrum
+
+Sprint 3 süresince ekibin günlük odak noktaları ve görev dağılımı:
+
+- **Rabia Sena UYSAL (Product Owner):** GitHub reposunu fork ederek Railway altyapısını kurdu ve uygulamanın canlıya alınmasını (deployment) sağladı.
+- **Kadir Zeybekoğlu (Scrum Master):** Projenin tanıtım kurgusu ve video çalışmalarını yürüttü, canlı ortamdaki ürünü uçtan uca test etti ve takım koordinasyonunu sağladı.
+- **Sena Nur Ayçiçek (Developer):** Sprint 3 dokümantasyonunu ve raporlamalarını hazırladı, tanıtım videosu hazırlık süreçlerine destek verdi.
+
+## Sprint Board Update
+
+Miro Board Ekran Görüntüleri (Sprint 3 Final Board):
+
+![Sprint 3 Board - 1](/readme-img/sprint-3-board-0.png)
+![Sprint 3 Board - 2](/readme-img/sprint-3-board-1.png)
+![Sprint 3 Board - 3](/readme-img/sprint-3-board-2.png)
+
+## Live Deployment & Altyapı (Railway & Postgres)
+
+Canlı Uygulama Adresi: **[yzta-bootcamp-production-6e88.up.railway.app](https://yzta-bootcamp-production-6e88.up.railway.app)**
+
+| Railway Canlı Mimari & Postgres Veritabanı | Canlı Ürün Detay & Yapay Zeka Çıktı Ekranı |
+|---|---|
+| ![Railway Deployment & Networking](/readme-img/sprint-3-railway-deployment.png) | ![Live Product Generation Output](/readme-img/sprint-3-live-product.png) |
+
+## Ürün Durumu ve Canlı Çıktılar
+
+- **Canlı Altyapı Entegrasyonu:** Railway platformu üzerinde FastAPI backend uygulaması canlı ortamda orkestre edilmiş, `yzta-bootcamp-production-6e88.up.railway.app` domaini altından servise açılmıştır.
+- **Yapay Zeka Ajan Çıktıları:** Canlı uygulamada girilen ürün detaylarına ("Vintage Kahverengi Deri Cüzdan") istinaden **Tasarımcı Agent** 8K stüdyo kalitesinde detaylı İngilizce görsel promptu oluşturmuş, **Metin Yazarı Agent** SEO odaklı ürün başlığı ve pazarlama metinlerini başarıyla üretmiştir.
+
+## Sprint Review
+
+**Tamamlanan Çalışmalar:**
+- GitHub reposu Rabia Sena UYSAL tarafından fork edilerek Railway cloud platformuna bağlandı ve canlıya alındı.
+- Ortam değişkenleri (`DATABASE_URL`, API anahtarları vb.) cloud sunucu ortamında güvenli şekilde tanımlandı.
+- Canlı sistem üzerinde Tasarımcı Agent ve Metin Yazarı Agent orkestrasyonu uçtan uca test edildi.
+- Uygulama internet üzerinden erişilebilir, canlı ve tam fonksiyonel bir platform haline getirildi.
+
+**Sprint Çıktısı:** OrkestrAI projesi Sprint 3 hedeflerine tam uyum sağlayarak Railway bulut altyapısında veritabanı entegrasyonu ile yayına alınmış ve başarıyla tamamlanmıştır.
+
+## Sprint Retrospective
+
+**İyi Giden Noktalar:**
+- Fork repo üzerinden Railway altyapısının hızlı ve sorunsuz kurulması.
+- Canlı ortamda AI ajanlarının kararlı çalışması ve yüksek kaliteli ürün metinleri ile promptlar üretmesi.
+- Takım içi iletişimin ve deployment organizasyonunun yüksek verimle yürütülmesi.
+- Takım ruhunu koruyup Scrum boyunca özveriyle çalışıldığı için takım üyeleri birbirini tebrik etti.
+
+**Geliştirilmesi Gereken Noktalar:**
+- İleriki sürümlerde canlı ortamdaki istek sürelerini düşürmek adına önbellekleme (caching) mekanizmalarının eklenmesi.
+- İleride başka projeler için konuşmalar ve değerlendirmeler yapıldı.
+
+**Proje Sonuç Değerlendirmesi:**
+- OrkestrAI, 3 sprintlik bootcamp maratonu sonunda planlanan tüm teknik ve işlevsel gereksinimleri tamamlayarak canlıda hizmet veren prodüksiyon seviyesinde bir AI orkestrasyon ürünü haline gelmiştir.
+
+
