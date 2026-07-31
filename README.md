@@ -6,8 +6,6 @@
 |---|---|
 | Rabia Sena UYSAL | Product Owner |
 | Kadir Zeybekoğlu | Scrum Master |
-| Bengisu Sarıkaya | Developer |
-| Kutay Çalış | Developer |
 | Sena Nur Ayçiçek | Developer |
 
 ## Ürün İsmi
@@ -250,11 +248,7 @@ Sprint 3'te projenin canlıya alınması (Deployment) hedef olarak belirlenmişt
 
 ## Daily Scrum
 
-Sprint 3 süresince ekibin günlük odak noktaları ve görev dağılımı:
-
-- **Rabia Sena UYSAL (Product Owner):** GitHub reposunu fork ederek Railway altyapısını kurdu ve uygulamanın canlıya alınmasını (deployment) sağladı.
-- **Kadir Zeybekoğlu (Scrum Master):** Projenin tanıtım kurgusu ve video çalışmalarını yürüttü, canlı ortamdaki ürünü uçtan uca test etti ve takım koordinasyonunu sağladı.
-- **Sena Nur Ayçiçek (Developer):** Sprint 3 dokümantasyonunu ve raporlamalarını hazırladı, tanıtım videosu hazırlık süreçlerine destek verdi.
+![Daily Scrum](/readme-img/sprint-3-daily-scrum.png)
 
 ## Sprint Board Update
 
